@@ -1,0 +1,49 @@
+{
+ "name": "LibreTV 点播源（2026-12 实测可用）",
+ "version": 2,
+ "sources": [
+  {
+   "name": "360资源",
+   "url": "https://www.360zy.com/api.php/provide/vod",
+   "detail": "https://www.360zy.com",
+   "isAdult": false
+  },
+  {
+   "name": "魔都资源",
+   "url": "https://www.mdzyapi.com/api.php/provide/vod",
+   "detail": "https://www.mdzyapi.com",
+   "isAdult": false
+  },
+  {
+   "name": "光速资源",
+   "url": "https://api.guangsuapi.com/api.php/provide/vod",
+   "detail": "https://api.guangsuapi.com",
+   "isAdult": false
+  },
+  {
+   "name": "金鹰资源",
+   "url": "https://jyzyapi.com/api.php/provide/vod",
+   "detail": "https://jyzyapi.com",
+   "isAdult": false
+  },
+  {
+   "name": "虎牙资源",
+   "url": "https://www.huyaapi.com/api.php/provide/vod",
+   "detail": "https://www.huyaapi.com",
+   "isAdult": false
+  },
+  {
+   "name": "百度资源",
+   "url": "https://api.apibdzy.com/api.php/provide/vod",
+   "detail": "https://api.apibdzy.com",
+   "isAdult": false
+  },
+  {
+   "name": "非凡资源",
+   "url": "https://api.ffzyapi.com/api.php/provide/vod",
+   "detail": "https://api.ffzyapi.com",
+   "isAdult": false
+  }
+ ],
+ "liveSources": []
+}
